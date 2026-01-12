@@ -1,0 +1,57 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide scrollbar but keep scroll */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+/* Hide scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Glow for active card */
+.glow-ring {
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.15),
+    0 20px 40px rgba(0,0,0,0.4);
+}
+/* Premium background */
+.app-bg {
+    background:
+            radial-gradient(1200px 600px at 10% 10%, rgba(99,102,241,0.12), transparent),
+            radial-gradient(800px 400px at 90% 20%, rgba(16,185,129,0.10), transparent),
+            radial-gradient(600px 600px at 50% 90%, rgba(236,72,153,0.08), transparent),
+            linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+/* Soft grain texture (very subtle) */
+.app-bg::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.025'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+}
+.card-glow {
+    box-shadow:
+            0 10px 30px rgba(0,0,0,0.15),
+            0 0 0 1px rgba(255,255,255,0.08);
+}
+.Card {
+    padding: 10px;
+    margin: auto;
+    display: flex
+}
+
